@@ -3,7 +3,7 @@ graphviz==0.20.1
 matplotlib==3.10.5
 networkx==3.1
 numpy==2.2.6
-onnx==1.16.2
+onnx==1.22.0
 torch==2.10.0
 torchvision==0.25.0
 typer==0.24.1
